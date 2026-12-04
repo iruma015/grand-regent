@@ -2,7 +2,7 @@
 
 A 2D action game in pure C + SDL3.
 
-Build by @iruma015 and @Johnycakee69
+Build by [iruma015](https://github.com/iruma015) and [Johnycakee69](Johnycakee69)
 
 ## Build
 
