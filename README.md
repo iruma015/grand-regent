@@ -3,6 +3,7 @@
 A 2D action game in pure C + SDL3.
 
 Built by [iruma015](https://github.com/iruma015) and [Johnycakee69](Johnycakee69)
+
 (First university project together)
 
 ## Build
