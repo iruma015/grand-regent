@@ -1,6 +1,7 @@
 # Grand Regent
 
 A 2D action game in pure C + SDL3.
+
 Build by @iruma015 and @Johnycakee69
 
 ## Build
